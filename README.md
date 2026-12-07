@@ -1,7 +1,7 @@
 # Nice to e-meet you, I'm Daniel
 
 I build applied AI and ML systems, and I come from statistics and data science.
-Master's student at Carnegie Mellon (MISM, Business Intelligence & Data Analytics), graduating December 2027.
+Master's student at Carnegie Mellon, graduating December 2027.
 B.S. in Statistics and Data Science from UNC–Chapel Hill.
 
 Seeking Summer 2027 internships in AI/ML and data science.
