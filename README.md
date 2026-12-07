@@ -29,5 +29,5 @@ Co-developed a dual-stream EfficientNet pipeline that combines Sentinel-1 radar 
 ## Currently
 
 - **[Dreamer from Pixels](https://github.com/DDaniel-code/dreamer-pixels)** · CMU 11-785. DreamerV1-style latent world models for visual control on the DeepMind Control Suite.
-- **GPU inference benchmarking.** Comparing vLLM with Hugging Face Transformers on A100 and V100 GPUs across concurrency levels and context lengths. Work in progress; no performance claims yet.
+- **[GPU Inference Benchmark](https://github.com/DDaniel-code/Gpu-inference-bench)** · The same 7B–8B instruct models on six NVIDIA GPUs (L4, A10G and L40S on AWS; A40, A100 and H200 on a shared cluster), vLLM against a Hugging Face Transformers baseline across concurrency levels and prompt lengths. On the AWS cards vLLM was 1.1 to 3.0 times faster, and for 2k and 6k-token prompts under load the L40S was 33 to 38 % cheaper per token than either 24 GB card. [Interactive explanation](https://ddaniel-code.github.io/Gpu-inference-bench/). Serving is measured; fine-tuning comes next.
 - **Yuan Link.** A record-keeping tool for a matchmaking charity program. Early stage.
