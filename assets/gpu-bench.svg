@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 350" width="1040" height="350" font-family="'Inter Tight','Helvetica Neue',Helvetica,Arial,'PingFang SC','Microsoft YaHei',sans-serif" role="img" aria-labelledby="t d"><title id="t">GPU Inference Benchmark</title><desc id="d">The same 7B to 8B language models on six GPUs: every request timed, then the server watched, overloaded and broken on purpose.</desc><defs><marker id="ar" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="8.5" markerHeight="8.5" orient="auto"><path d="M1 1.4L9 5L1 8.6z" fill="#34454e"/></marker></defs><rect x="0.5" y="0.5" width="1039" height="349" rx="14" fill="#eef2f4" stroke="#cfd9dd"/>
+<text x="30" y="41" font-size="12" font-weight="600" letter-spacing="2" fill="#c9541f">PERSONAL PROJECT · IN PROGRESS</text>
+<text x="30" y="77" font-size="29" font-weight="700" letter-spacing="-0.6" fill="#10171b">GPU Inference Benchmark</text>
+<text x="30" y="102" font-size="15.5" fill="#5b6b73">The same 7B to 8B language models on six GPUs: every request timed, then the server watched, overloaded and broken on purpose.</text>
+<rect x="30.0" y="122" width="222.5" height="168" rx="9" fill="#f8fafb" stroke="#cfd9dd"/>
+<text x="44.0" y="149" font-size="12.0" letter-spacing="1.5"><tspan font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-weight="600" fill="#c9541f">01</tspan><tspan dx="8" font-weight="700" fill="#10171b">LAUNCH</tspan></text>
+<line x1="44.0" y1="161" x2="238.5" y2="161" stroke="#cfd9dd"/>
+<rect x="44.0" y="179" width="8" height="8" rx="2.2" fill="#7d929c"/>
+<text x="62.0" y="188.5" font-size="16" font-weight="550" letter-spacing="-0.1" fill="#10171b">AWS launcher</text>
+<rect x="44.0" y="208" width="8" height="8" rx="2.2" fill="#7d929c"/>
+<text x="62.0" y="217.5" font-size="16" font-weight="550" letter-spacing="-0.1" fill="#10171b">Slurm jobs</text>
+<rect x="282.5" y="122" width="222.5" height="168" rx="9" fill="#f8fafb" stroke="#cfd9dd"/>
+<text x="296.5" y="149" font-size="12.0" letter-spacing="1.5"><tspan font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-weight="600" fill="#c9541f">02</tspan><tspan dx="8" font-weight="700" fill="#10171b">DRIVE</tspan></text>
+<line x1="296.5" y1="161" x2="491.0" y2="161" stroke="#cfd9dd"/>
+<rect x="296.5" y="179" width="8" height="8" rx="2.2" fill="#7d929c"/>
+<text x="314.5" y="188.5" font-size="16" font-weight="550" letter-spacing="-0.1" fill="#10171b">Plan runner</text>
+<rect x="296.5" y="208" width="8" height="8" rx="2.2" fill="#7d929c"/>
+<text x="314.5" y="217.5" font-size="16" font-weight="550" letter-spacing="-0.1" fill="#10171b">Load generator</text>
+<rect x="296.5" y="237" width="8" height="8" rx="2.2" fill="#7d929c"/>
+<text x="314.5" y="246.5" font-size="16" font-weight="550" letter-spacing="-0.1" fill="#10171b">Fault injector</text>
+<path d="M258.5 206.0 H276.5" stroke="#34454e" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="535.0" y="122" width="222.5" height="168" rx="9" fill="#f8fafb" stroke="#cfd9dd"/>
+<text x="549.0" y="149" font-size="12.0" letter-spacing="1.5"><tspan font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-weight="600" fill="#c9541f">03</tspan><tspan dx="8" font-weight="700" fill="#10171b">ON THE GPU NODE</tspan></text>
+<line x1="549.0" y1="161" x2="743.5" y2="161" stroke="#cfd9dd"/>
+<rect x="549.0" y="179" width="8" height="8" rx="2.2" fill="#7d929c"/>
+<text x="567.0" y="188.5" font-size="16" font-weight="550" letter-spacing="-0.1" fill="#10171b">Supervisor</text>
+<rect x="549.0" y="208" width="8" height="8" rx="2.2" fill="#c9541f"/>
+<text x="567.0" y="217.5" font-size="16" font-weight="700" letter-spacing="-0.1" fill="#10171b">vLLM server</text>
+<rect x="549.0" y="237" width="8" height="8" rx="2.2" fill="#7d929c"/>
+<text x="567.0" y="246.5" font-size="16" font-weight="550" letter-spacing="-0.1" fill="#10171b">Transformers baseline</text>
+<rect x="549.0" y="266" width="8" height="8" rx="2.2" fill="#7d929c"/>
+<text x="567.0" y="275.5" font-size="16" font-weight="550" letter-spacing="-0.1" fill="#10171b">GPU sampler</text>
+<path d="M511.0 206.0 H529.0" stroke="#34454e" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="787.5" y="122" width="222.5" height="168" rx="9" fill="#f8fafb" stroke="#cfd9dd"/>
+<text x="801.5" y="149" font-size="11.0" letter-spacing="1.0"><tspan font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-weight="600" fill="#c9541f">04</tspan><tspan dx="8" font-weight="700" fill="#10171b">MEASURE AND PUBLISH</tspan></text>
+<line x1="801.5" y1="161" x2="996.0" y2="161" stroke="#cfd9dd"/>
+<rect x="801.5" y="179" width="8" height="8" rx="2.2" fill="#7d929c"/>
+<text x="819.5" y="188.5" font-size="16" font-weight="550" letter-spacing="-0.1" fill="#10171b">Raw records</text>
+<rect x="801.5" y="208" width="8" height="8" rx="2.2" fill="#7d929c"/>
+<text x="819.5" y="217.5" font-size="16" font-weight="550" letter-spacing="-0.1" fill="#10171b">Summaries</text>
+<rect x="801.5" y="237" width="8" height="8" rx="2.2" fill="#c9541f"/>
+<text x="819.5" y="246.5" font-size="16" font-weight="550" letter-spacing="-0.1" fill="#10171b">Explainer site</text>
+<rect x="801.5" y="266" width="8" height="8" rx="2.2" fill="#7d929c"/>
+<text x="819.5" y="275.5" font-size="16" font-weight="550" letter-spacing="-0.1" fill="#10171b">Alert rules</text>
+<path d="M763.5 206.0 H781.5" stroke="#34454e" stroke-width="1.6" marker-end="url(#ar)"/>
+<text x="30" y="326" font-size="14.5"><tspan font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="18" font-weight="600" fill="#10171b">6</tspan><tspan dx="8" fill="#5b6b73">GPUs</tspan></text>
+<text x="118.0878" y="326" font-size="14.5"><tspan font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="18" font-weight="600" fill="#10171b">324</tspan><tspan dx="8" fill="#5b6b73">benchmark cells</tspan></text>
+<text x="300.4662" y="326" font-size="14.5"><tspan font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="18" font-weight="600" fill="#10171b">623 → 7,992</tspan><tspan dx="8" fill="#5b6b73">tokens/s at 64 users, L4 → H200</tspan></text>
+</svg>
