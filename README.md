@@ -34,10 +34,10 @@ CNN and masked-autoencoder experiments for decoding 24-bit L-SIG headers from 5 
 A reproduction of Dreamer V1 from pixels on the DeepMind Control Suite. The team's own PyTorch implementation reaches the reference scores at 1M steps on both tasks it ran, and 63 training runs then test which settings matter and why some runs fail to learn. [Interactive pages](https://ddaniel-code.github.io/dreamer-pixels/) · [Full architecture](https://github.com/DDaniel-code/dreamer-pixels#system-architecture)  
 `PyTorch` `world models` `Slurm`
 
-<a href="https://github.com/DDaniel-code/crm-agent-stack"><img src="assets/crm-agent-stack.svg" alt="CRM Agent Stack in four parts: entry and sources, the ETL pipeline, the store and typed access, and the planned later stages" width="100%"></a>
+<a href="https://github.com/DDaniel-code/crm-agent-stack"><img src="assets/crm-agent-stack.svg" alt="CRM Agent Stack in three parts: entry and sources, the ETL pipeline, and the store with typed access" width="100%"></a>
 
 **[CRM Agent Stack](https://github.com/DDaniel-code/crm-agent-stack)** · AI agent project  
-A layered, local-first CRM decision-support stack: reliable data first, models and AI agents on top. The data foundation is public: synthetic data, a validated ETL pipeline, a SQLite feature store and typed reads, with tests and CI. [Full architecture](https://github.com/DDaniel-code/crm-agent-stack#what-is-here-now-stage-1-the-data-foundation)  
+A layered, local-first CRM decision-support stack: reliable data first, models and AI agents on top. The data foundation is public: synthetic data, a validated ETL pipeline, a SQLite feature store and typed reads, with tests and CI. [Full architecture](https://github.com/DDaniel-code/crm-agent-stack#what-is-here-the-data-foundation)  
 `pandas` `SQLite` `Pydantic`
 
 ## Currently

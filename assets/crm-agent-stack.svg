@@ -1,54 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 370" width="1040" height="370" font-family="'Inter Tight','Helvetica Neue',Helvetica,Arial,'PingFang SC','Microsoft YaHei',sans-serif" role="img" aria-labelledby="t d"><title id="t">CRM Agent Stack</title><desc id="d">Reliable data first: a tested, local-first data foundation that later model and agent layers will read from, never overwrite.</desc><defs><marker id="ar" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="8.5" markerHeight="8.5" orient="auto"><path d="M1 1.4L9 5L1 8.6z" fill="#34454e"/></marker></defs><rect x="0.5" y="0.5" width="1039" height="369" rx="14" fill="#eef2f4" stroke="#cfd9dd"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 350" width="1040" height="350" font-family="'Inter Tight','Helvetica Neue',Helvetica,Arial,'PingFang SC','Microsoft YaHei',sans-serif" role="img" aria-labelledby="t d"><title id="t">CRM Agent Stack</title><desc id="d">Reliable data first: synthetic sources, an ETL pipeline that stops on bad data, and a SQLite feature store read through typed records.</desc><defs><marker id="ar" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="8.5" markerHeight="8.5" orient="auto"><path d="M1 1.4L9 5L1 8.6z" fill="#34454e"/></marker></defs><rect x="0.5" y="0.5" width="1039" height="349" rx="14" fill="#eef2f4" stroke="#cfd9dd"/>
 <text x="30" y="41" font-size="12" font-weight="600" letter-spacing="2" fill="#c9541f">AI AGENT PROJECT</text>
 <text x="30" y="77" font-size="29" font-weight="700" letter-spacing="-0.6" fill="#10171b">CRM Agent Stack</text>
-<text x="30" y="102" font-size="15.5" fill="#5b6b73">Reliable data first: a tested, local-first data foundation that later model and agent layers will read from, never overwrite.</text>
-<rect x="30.0" y="122" width="222.5" height="188" rx="9" fill="#f8fafb" stroke="#cfd9dd"/>
+<text x="30" y="102" font-size="15.5" fill="#5b6b73">Reliable data first: synthetic sources, an ETL pipeline that stops on bad data, and a SQLite feature store read through typed records.</text>
+<rect x="30.0" y="122" width="306.7" height="168" rx="9" fill="#f8fafb" stroke="#cfd9dd"/>
 <text x="44.0" y="149" font-size="12.0" letter-spacing="1.5"><tspan font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-weight="600" fill="#c9541f">01</tspan><tspan dx="8" font-weight="700" fill="#10171b">ENTRY AND SOURCES</tspan></text>
-<line x1="44.0" y1="161" x2="238.5" y2="161" stroke="#cfd9dd"/>
+<line x1="44.0" y1="161" x2="322.7" y2="161" stroke="#cfd9dd"/>
 <rect x="44.0" y="179" width="8" height="8" rx="2.2" fill="#7d929c"/>
 <text x="62.0" y="188.5" font-size="16" font-weight="550" letter-spacing="-0.1" fill="#10171b">ETL command</text>
 <rect x="44.0" y="208" width="8" height="8" rx="2.2" fill="#7d929c"/>
 <text x="62.0" y="217.5" font-size="16" font-weight="550" letter-spacing="-0.1" fill="#10171b">Synthetic generator</text>
 <rect x="44.0" y="237" width="8" height="8" rx="2.2" fill="#7d929c"/>
 <text x="62.0" y="246.5" font-size="16" font-weight="550" letter-spacing="-0.1" fill="#10171b">Raw CSVs</text>
-<rect x="282.5" y="122" width="222.5" height="188" rx="9" fill="#f8fafb" stroke="#cfd9dd"/>
-<text x="296.5" y="149" font-size="12.0" letter-spacing="1.5"><tspan font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-weight="600" fill="#c9541f">02</tspan><tspan dx="8" font-weight="700" fill="#10171b">ETL PIPELINE</tspan></text>
-<line x1="296.5" y1="161" x2="491.0" y2="161" stroke="#cfd9dd"/>
-<rect x="296.5" y="179" width="8" height="8" rx="2.2" fill="#7d929c"/>
-<text x="314.5" y="188.5" font-size="16" font-weight="550" letter-spacing="-0.1" fill="#10171b">Extract</text>
-<rect x="296.5" y="208" width="8" height="8" rx="2.2" fill="#c9541f"/>
-<text x="314.5" y="217.5" font-size="16" font-weight="700" letter-spacing="-0.1" fill="#10171b">Validate</text>
-<rect x="296.5" y="237" width="8" height="8" rx="2.2" fill="#7d929c"/>
-<text x="314.5" y="246.5" font-size="16" font-weight="550" letter-spacing="-0.1" fill="#10171b">Transform</text>
-<rect x="296.5" y="266" width="8" height="8" rx="2.2" fill="#7d929c"/>
-<text x="314.5" y="275.5" font-size="16" font-weight="550" letter-spacing="-0.1" fill="#10171b">Load</text>
-<path d="M258.5 216.0 H276.5" stroke="#34454e" stroke-width="1.6" marker-end="url(#ar)"/>
-<rect x="535.0" y="122" width="222.5" height="188" rx="9" fill="#f8fafb" stroke="#cfd9dd"/>
-<text x="549.0" y="149" font-size="12.0" letter-spacing="1.5"><tspan font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-weight="600" fill="#c9541f">03</tspan><tspan dx="8" font-weight="700" fill="#10171b">STORE AND ACCESS</tspan></text>
-<line x1="549.0" y1="161" x2="743.5" y2="161" stroke="#cfd9dd"/>
-<rect x="549.0" y="179" width="8" height="8" rx="2.2" fill="#7d929c"/>
-<text x="567.0" y="188.5" font-size="16" font-weight="550" letter-spacing="-0.1" fill="#10171b">SQLite feature store</text>
-<rect x="549.0" y="208" width="8" height="8" rx="2.2" fill="#7d929c"/>
-<text x="567.0" y="217.5" font-size="16" font-weight="550" letter-spacing="-0.1" fill="#10171b">CustomerRepository</text>
-<rect x="549.0" y="237" width="8" height="8" rx="2.2" fill="#c9541f"/>
-<text x="567.0" y="246.5" font-size="16" font-weight="550" letter-spacing="-0.1" fill="#10171b">CustomerProfile</text>
-<rect x="549.0" y="266" width="8" height="8" rx="2.2" fill="#7d929c"/>
-<text x="567.0" y="275.5" font-size="16" font-weight="550" letter-spacing="-0.1" fill="#10171b">Run report</text>
-<path d="M511.0 216.0 H529.0" stroke="#34454e" stroke-width="1.6" marker-end="url(#ar)"/>
-<rect x="787.5" y="122" width="222.5" height="188" rx="9" fill="#f8fafb" stroke="#cfd9dd"/>
-<text x="801.5" y="149" font-size="12.0" letter-spacing="1.5"><tspan font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-weight="600" fill="#c9541f">04</tspan><tspan dx="8" font-weight="700" fill="#10171b">ROADMAP</tspan></text>
-<line x1="801.5" y1="161" x2="996.0" y2="161" stroke="#cfd9dd"/>
-<rect x="802.1" y="179.6" width="6.8" height="6.8" rx="2" fill="none" stroke="#8fa1aa" stroke-width="1.2" stroke-dasharray="2 1.4"/>
-<text x="819.5" y="188.5" font-size="16" font-weight="500" letter-spacing="-0.1" fill="#5b6b73">Risk model</text>
-<rect x="802.1" y="208.6" width="6.8" height="6.8" rx="2" fill="none" stroke="#8fa1aa" stroke-width="1.2" stroke-dasharray="2 1.4"/>
-<text x="819.5" y="217.5" font-size="16" font-weight="500" letter-spacing="-0.1" fill="#5b6b73">API + rule-based</text>
-<text x="819.5" y="237.5" font-size="16" font-weight="500" letter-spacing="-0.1" fill="#5b6b73">advice</text>
-<rect x="802.1" y="257.6" width="6.8" height="6.8" rx="2" fill="none" stroke="#8fa1aa" stroke-width="1.2" stroke-dasharray="2 1.4"/>
-<text x="819.5" y="266.5" font-size="16" font-weight="500" letter-spacing="-0.1" fill="#5b6b73">Agent layer</text>
-<rect x="802.1" y="286.6" width="6.8" height="6.8" rx="2" fill="none" stroke="#8fa1aa" stroke-width="1.2" stroke-dasharray="2 1.4"/>
-<text x="819.5" y="295.5" font-size="16" font-weight="500" letter-spacing="-0.1" fill="#5b6b73">Evaluation + delivery</text>
-<path d="M763.5 216.0 H781.5" stroke="#34454e" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#ar)"/>
-<text x="30" y="346" font-size="14.5"><tspan font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="18" font-weight="600" fill="#10171b">Stage 1 of 5</tspan><tspan dx="8" fill="#5b6b73">is in the repository</tspan></text>
-<text x="305.596" y="346" font-size="14.5"><tspan font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="18" font-weight="600" fill="#10171b">4</tspan><tspan dx="8" fill="#5b6b73">derived features</tspan></text>
-<text x="461.10880000000003" y="346" font-size="14.5"><tspan font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="18" font-weight="600" fill="#10171b">CI</tspan><tspan dx="8" fill="#5b6b73">ruff, pytest, ETL smoke run</tspan></text>
+<rect x="366.7" y="122" width="306.7" height="168" rx="9" fill="#f8fafb" stroke="#cfd9dd"/>
+<text x="380.7" y="149" font-size="12.0" letter-spacing="1.5"><tspan font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-weight="600" fill="#c9541f">02</tspan><tspan dx="8" font-weight="700" fill="#10171b">ETL PIPELINE</tspan></text>
+<line x1="380.7" y1="161" x2="659.3" y2="161" stroke="#cfd9dd"/>
+<rect x="380.7" y="179" width="8" height="8" rx="2.2" fill="#7d929c"/>
+<text x="398.7" y="188.5" font-size="16" font-weight="550" letter-spacing="-0.1" fill="#10171b">Extract</text>
+<rect x="380.7" y="208" width="8" height="8" rx="2.2" fill="#c9541f"/>
+<text x="398.7" y="217.5" font-size="16" font-weight="700" letter-spacing="-0.1" fill="#10171b">Validate</text>
+<rect x="380.7" y="237" width="8" height="8" rx="2.2" fill="#7d929c"/>
+<text x="398.7" y="246.5" font-size="16" font-weight="550" letter-spacing="-0.1" fill="#10171b">Transform</text>
+<rect x="380.7" y="266" width="8" height="8" rx="2.2" fill="#7d929c"/>
+<text x="398.7" y="275.5" font-size="16" font-weight="550" letter-spacing="-0.1" fill="#10171b">Load</text>
+<path d="M342.7 206.0 H360.7" stroke="#34454e" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="703.3" y="122" width="306.7" height="168" rx="9" fill="#f8fafb" stroke="#cfd9dd"/>
+<text x="717.3" y="149" font-size="12.0" letter-spacing="1.5"><tspan font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-weight="600" fill="#c9541f">03</tspan><tspan dx="8" font-weight="700" fill="#10171b">STORE AND ACCESS</tspan></text>
+<line x1="717.3" y1="161" x2="996.0" y2="161" stroke="#cfd9dd"/>
+<rect x="717.3" y="179" width="8" height="8" rx="2.2" fill="#7d929c"/>
+<text x="735.3" y="188.5" font-size="16" font-weight="550" letter-spacing="-0.1" fill="#10171b">SQLite feature store</text>
+<rect x="717.3" y="208" width="8" height="8" rx="2.2" fill="#7d929c"/>
+<text x="735.3" y="217.5" font-size="16" font-weight="550" letter-spacing="-0.1" fill="#10171b">CustomerRepository</text>
+<rect x="717.3" y="237" width="8" height="8" rx="2.2" fill="#c9541f"/>
+<text x="735.3" y="246.5" font-size="16" font-weight="550" letter-spacing="-0.1" fill="#10171b">CustomerProfile</text>
+<rect x="717.3" y="266" width="8" height="8" rx="2.2" fill="#7d929c"/>
+<text x="735.3" y="275.5" font-size="16" font-weight="550" letter-spacing="-0.1" fill="#10171b">Run report</text>
+<path d="M679.3 206.0 H697.3" stroke="#34454e" stroke-width="1.6" marker-end="url(#ar)"/>
+<text x="30" y="326" font-size="14.5"><tspan font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="18" font-weight="600" fill="#10171b">2</tspan><tspan dx="8" fill="#5b6b73">tables in the store</tspan></text>
+<text x="198.99779999999998" y="326" font-size="14.5"><tspan font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="18" font-weight="600" fill="#10171b">4</tspan><tspan dx="8" fill="#5b6b73">derived features</tspan></text>
+<text x="354.5106" y="326" font-size="14.5"><tspan font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="18" font-weight="600" fill="#10171b">CI</tspan><tspan dx="8" fill="#5b6b73">ruff, pytest, ETL smoke run</tspan></text>
 </svg>
