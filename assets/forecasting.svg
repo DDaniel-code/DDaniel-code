@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 350" width="1040" height="350" font-family="'Inter Tight','Helvetica Neue',Helvetica,Arial,'PingFang SC','Microsoft YaHei',sans-serif" role="img" aria-labelledby="t d"><title id="t">Multi-Horizon Forecasting</title><desc id="d">An hourly, non-negative target per entity, forecast 1, 6, 24 and 48 hours ahead by a frozen blend of three tree models.</desc><defs><marker id="ar" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="8.5" markerHeight="8.5" orient="auto"><path d="M1 1.4L9 5L1 8.6z" fill="#34454e"/></marker></defs><rect x="0.5" y="0.5" width="1039" height="349" rx="14" fill="#eef2f4" stroke="#cfd9dd"/>
+<text x="30" y="41" font-size="12" font-weight="600" letter-spacing="2" fill="#c9541f">INFORMS 2026 DATA CHALLENGE</text>
+<text x="30" y="77" font-size="29" font-weight="700" letter-spacing="-0.6" fill="#10171b">Multi-Horizon Forecasting</text>
+<text x="30" y="102" font-size="15.5" fill="#5b6b73">An hourly, non-negative target per entity, forecast 1, 6, 24 and 48 hours ahead by a frozen blend of three tree models.</text>
+<rect x="30.0" y="122" width="222.5" height="168" rx="9" fill="#f8fafb" stroke="#cfd9dd"/>
+<text x="44.0" y="149" font-size="12.0" letter-spacing="1.5"><tspan font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-weight="600" fill="#c9541f">01</tspan><tspan dx="8" font-weight="700" fill="#10171b">PANEL</tspan></text>
+<line x1="44.0" y1="161" x2="238.5" y2="161" stroke="#cfd9dd"/>
+<rect x="44.0" y="179" width="8" height="8" rx="2.2" fill="#7d929c"/>
+<text x="62.0" y="188.5" font-size="16" font-weight="550" letter-spacing="-0.1" fill="#10171b">Entity panel</text>
+<rect x="44.0" y="208" width="8" height="8" rx="2.2" fill="#7d929c"/>
+<text x="62.0" y="217.5" font-size="16" font-weight="550" letter-spacing="-0.1" fill="#10171b">Panel validation</text>
+<rect x="282.5" y="122" width="222.5" height="168" rx="9" fill="#f8fafb" stroke="#cfd9dd"/>
+<text x="296.5" y="149" font-size="10.5" letter-spacing="0.75"><tspan font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-weight="600" fill="#c9541f">02</tspan><tspan dx="8" font-weight="700" fill="#10171b">LEAKAGE-SAFE FEATURES</tspan></text>
+<line x1="296.5" y1="161" x2="491.0" y2="161" stroke="#cfd9dd"/>
+<rect x="296.5" y="179" width="8" height="8" rx="2.2" fill="#7d929c"/>
+<text x="314.5" y="188.5" font-size="16" font-weight="550" letter-spacing="-0.1" fill="#10171b">History features</text>
+<rect x="296.5" y="208" width="8" height="8" rx="2.2" fill="#7d929c"/>
+<text x="314.5" y="217.5" font-size="16" font-weight="550" letter-spacing="-0.1" fill="#10171b">Future covariates</text>
+<rect x="296.5" y="237" width="8" height="8" rx="2.2" fill="#7d929c"/>
+<text x="314.5" y="246.5" font-size="16" font-weight="550" letter-spacing="-0.1" fill="#10171b">Origin and horizon</text>
+<path d="M258.5 206.0 H276.5" stroke="#34454e" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="535.0" y="122" width="222.5" height="168" rx="9" fill="#f8fafb" stroke="#cfd9dd"/>
+<text x="549.0" y="149" font-size="12.0" letter-spacing="1.5"><tspan font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-weight="600" fill="#c9541f">03</tspan><tspan dx="8" font-weight="700" fill="#10171b">MODELS</tspan></text>
+<line x1="549.0" y1="161" x2="743.5" y2="161" stroke="#cfd9dd"/>
+<rect x="549.0" y="179" width="8" height="8" rx="2.2" fill="#7d929c"/>
+<text x="567.0" y="188.5" font-size="16" font-weight="550" letter-spacing="-0.1" fill="#10171b">Extra Trees</text>
+<rect x="549.0" y="208" width="8" height="8" rx="2.2" fill="#7d929c"/>
+<text x="567.0" y="217.5" font-size="16" font-weight="550" letter-spacing="-0.1" fill="#10171b">LightGBM</text>
+<rect x="549.0" y="237" width="8" height="8" rx="2.2" fill="#7d929c"/>
+<text x="567.0" y="246.5" font-size="16" font-weight="550" letter-spacing="-0.1" fill="#10171b">CatBoost</text>
+<rect x="549.6" y="266.6" width="6.8" height="6.8" rx="2" fill="none" stroke="#8fa1aa" stroke-width="1.2" stroke-dasharray="2 1.4"/>
+<text x="567.0" y="275.5" font-size="16" font-weight="500" letter-spacing="-0.1" fill="#5b6b73">Entity-disjoint folds</text>
+<path d="M511.0 206.0 H529.0" stroke="#34454e" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="787.5" y="122" width="222.5" height="168" rx="9" fill="#f8fafb" stroke="#cfd9dd"/>
+<text x="801.5" y="149" font-size="12.0" letter-spacing="1.5"><tspan font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-weight="600" fill="#c9541f">04</tspan><tspan dx="8" font-weight="700" fill="#10171b">FORECAST</tspan></text>
+<line x1="801.5" y1="161" x2="996.0" y2="161" stroke="#cfd9dd"/>
+<rect x="801.5" y="179" width="8" height="8" rx="2.2" fill="#c9541f"/>
+<text x="819.5" y="188.5" font-size="16" font-weight="700" letter-spacing="-0.1" fill="#10171b">Per-horizon blend</text>
+<rect x="801.5" y="208" width="8" height="8" rx="2.2" fill="#7d929c"/>
+<text x="819.5" y="217.5" font-size="16" font-weight="550" letter-spacing="-0.1" fill="#10171b">Zero clip</text>
+<rect x="801.5" y="237" width="8" height="8" rx="2.2" fill="#c9541f"/>
+<text x="819.5" y="246.5" font-size="16" font-weight="550" letter-spacing="-0.1" fill="#10171b">Forecasts</text>
+<path d="M763.5 206.0 H781.5" stroke="#34454e" stroke-width="1.6" marker-end="url(#ar)"/>
+<text x="30" y="326" font-size="14.5"><tspan font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="18" font-weight="600" fill="#10171b">4</tspan><tspan dx="8" fill="#5b6b73">horizons</tspan></text>
+<text x="136.7928" y="326" font-size="14.5"><tspan font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="18" font-weight="600" fill="#10171b">3</tspan><tspan dx="8" fill="#5b6b73">tree models</tspan></text>
+<text x="265.04560000000004" y="326" font-size="14.5"><tspan font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="18" font-weight="600" fill="#10171b">0</tspan><tspan dx="8" fill="#5b6b73">evaluation entities seen in training</tspan></text>
+</svg>
